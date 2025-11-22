@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+
+div .avatar{
+    border-radius: 50% !important;
+    width: 40px;
+}
+
+div .component{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    position: relative;
+
+    p, legend{
+          display: inline-block;
+
+    }
+
+    .share{
+        background-color: antiquewhite;
+        border-radius: 50%;
+        padding: 0.5rem;
+    }
+
+    .share:hover{
+        cursor: pointer;
+        background-color: black;
+    }
+}
+/* POPOVER */
+
+#myPopover {
+  position: absolute;
+  bottom: 40px;   /* lo mueve arriba del botón */
+  right: 0;
+  background: hsl(217, 19%, 35%);
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  color: white;
+  gap: 1rem;
+  align-items: center;
+}
+/* 
+
+div .icons{
+    width: auto;
+    height: auto;
+    display: none;
+    
+    flex-direction: row;
+    padding: 1rem;
+    gap: 0.5rem;
+    border-radius: 10px;
+    background-color: blue;
+    position: absolute;
+    z-index: 0;
+}
+
+*/ 
+
+
+
+
+
+
+
+
